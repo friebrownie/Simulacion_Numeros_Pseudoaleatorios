@@ -1,0 +1,15 @@
+# Archivos compilados de Java
+*.class
+
+# Archivos compilados de C++
+*.exe
+*.o
+*.obj
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuracion local de Visual Studio Code
+.vscode/
